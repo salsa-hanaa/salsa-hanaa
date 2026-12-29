@@ -6,6 +6,19 @@
 </p>
 
 <p align="center">
+  <a href="https://salsa-hanaa.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_EXPLORE_MY_PORTFOLIO-2F6BFF?style=for-the-badge&logoColor=white" alt="Explore My Portfolio"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>Curious about what I build?</b><br>
+  Explore my personal universe to discover my projects, experiences, achievements, and more!
+  <br><br>
+  🌌 <a href="https://salsa-hanaa.vercel.app/"><b>Visit My Portfolio Website →</b></a>
+</p>
+
+<p align="center">
   <a href="https://my.spline.design/girlflowerscopy-YPa3fsdcDvadVa8LPQRhxcsw/" target="_blank">
     <img src="https://raw.githubusercontent.com/salsa-hanaa/salsa-hanaa/main/assets/3d-animation.gif" width="450" alt="Salsabila 3D Animation" />
   </a>
